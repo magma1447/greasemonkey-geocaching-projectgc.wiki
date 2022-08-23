@@ -8,11 +8,11 @@ Latest Logs is a feature that display the a graphical summary of the 5 most rece
 <table width="100%" cellpadding="4" cellspacing="0">
 <tr>
 <td width="30%">2022-08-23</td>
-<td width="70%">Updated the code to account for the changes in the HTML.  Around Line 1082, changed from:<br>
+<td width="70%">Updated the code to account for the changes in the HTML. A span was added. Around Line 1082, changed from:<br>
 <pre>
 if (latestLogs.length < 5) {
     var node = $(jNode).find('div.HalfLeft.LogType h4 img[src]'),
-        logType = {};</pre>
+        logType = {};</pre>--> to:
 <pre>
 if (latestLogs.length < 5) {
     var node = $(jNode).find('span.h4 img[src]'),
