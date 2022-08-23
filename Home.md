@@ -8,4 +8,4 @@ There are TWO versions of the userscript:
 1. A version the requires an Project-GC account, as it uses information from that site.
 2. A generic version that should work regardless of membership (_Coming Soon!_)
 
-The documentation is a living document that is updated when the script is updated and changes.  Refer to the documentation to know when how how the script changes over time.  
+The [documentation](https://github.com/magma1447/greasemonkey-geocaching-projectgc/wiki/Documentation-Home) is a living document that is updated when the script is updated and changes.  Refer to the documentation to know when how how the script changes over time.  
