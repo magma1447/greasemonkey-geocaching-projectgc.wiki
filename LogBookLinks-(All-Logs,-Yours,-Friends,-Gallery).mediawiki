@@ -1,6 +1,10 @@
 == Description==
 <b>Log Links (All Logs, Yours, Friends, Gallery)</b> is a feature that enhances and adds additional links to the already existing "All Logs | Gallery" links just above the log list.  This feature, <i>when fully implemented</i> will display the following (example):
 
+Current and Broken view:<br>
+<img src="https://github.com/magma1447/greasemonkey-geocaching-projectgc/blob/master/images/LogBookLinks_broken.png" width="400">
+
+When fixed, should display as such:
 <blockquote>View all logs (49) | Yours (1) | Friends (20) | Gallery (42)</blockquote>
 
 This feature is currently broken and does not function properly.  This is cited in Github Repo Issues: #115 and #116.
