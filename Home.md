@@ -1,4 +1,4 @@
-greasemonkey-geocaching-projectgc WIKI!
+### greasemonkey-geocaching-projectgc WIKI!
 
 This script utilizes the [GreaseMonkey](https://en.wikipedia.org/wiki/Greasemonkey) tool that enables browser users to enable user defined scripts that can modify webpages, add functionality, or perform various other functions.  
 
