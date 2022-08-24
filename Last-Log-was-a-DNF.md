@@ -1,7 +1,7 @@
 ## Description
 **Last Log was a DNF** is a feature that displays blue text just below the difficulty/terrain sections of a geocache page.  It will display the following blue colored text: "Cache Issues: The latest log for this cache is a DNF, please read the log before before beginning your search." (see below).
 
-<img src="https://github.com/jewettg/jewettg/blob/main/geocaching/latest_log_dnf.png" width="500">
+<img src="https://github.com/magma1447/greasemonkey-geocaching-projectgc/blob/master/images/latest_log_dnf.png" width="500">
 
 
 ## Change Log
