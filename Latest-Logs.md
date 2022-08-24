@@ -5,7 +5,7 @@
 
 
 ## Change Log
-### 2022-08-23
+### 2022-08-23; Issue #109.  Fixed in v2.3.15
 Updated the code to account for the changes in the HTML. A span was added. Around Line 1082, changed from:<br>
 <pre>
 if (latestLogs.length < 5) {
