@@ -6,7 +6,7 @@
 
 ## Change Log
 
-### 2022-08-23; Issue #109.  Fixed in v2.3.15
+### 2022-08-23; Issue #111.  Fixed in v2.3.15
 Updated the code to account for the changes in the HTML. A span was added. Around Line 855, changed from:<br>
 <pre>
 // If the first log is a DNF, display a blue warning on top of the page
