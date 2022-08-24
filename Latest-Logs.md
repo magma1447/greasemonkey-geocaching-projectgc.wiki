@@ -1,7 +1,7 @@
 ## Description
 **Latest Logs** is a feature that displays the a graphical summary of the 5 most recent logs of a geocache.  It will display the icons that represent the kinds of logs) at the top of the page under the section for the size of the Geocache (see below).
 
-<img src="https://github.com/jewettg/jewettg/blob/main/geocaching/latest_logs.png" width="500">
+<img src="https://github.com/magma1447/greasemonkey-geocaching-projectgc/blob/master/images/latest_logs.png" width="500">
 
 
 ## Change Log
